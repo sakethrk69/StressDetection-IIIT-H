@@ -1,0 +1,2262 @@
+{
+  "ISLE_SESS0131_BLOCKD02_01_sprt1.wav": {
+    "timestamps": [
+      [
+        0.45,
+        1.65
+      ],
+      [
+        1.9,
+        2.1
+      ],
+      [
+        3.15,
+        3.3
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_02_sprt1.wav": {
+    "timestamps": [
+      [
+        0.6,
+        1.2999999999999998
+      ],
+      [
+        1.4,
+        1.95
+      ],
+      [
+        3.25,
+        3.4
+      ],
+      [
+        3.7,
+        3.85
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_03_sprt1.wav": {
+    "timestamps": [
+      [
+        0.2,
+        0.9500000000000001
+      ],
+      [
+        1.2,
+        1.75
+      ],
+      [
+        2.0,
+        2.15
+      ],
+      [
+        3.25,
+        3.6
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_04_sprt1.wav": {
+    "timestamps": [
+      [
+        0.65,
+        1.0
+      ],
+      [
+        1.25,
+        1.4
+      ],
+      [
+        1.6,
+        2.1999999999999997
+      ],
+      [
+        2.45,
+        2.6
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_05_sprt1.wav": {
+    "timestamps": [
+      [
+        0.05,
+        0.2
+      ],
+      [
+        0.55,
+        0.9500000000000001
+      ],
+      [
+        1.15,
+        1.45
+      ],
+      [
+        2.8,
+        2.9499999999999997
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_06_sprt1.wav": {
+    "timestamps": [
+      [
+        0.6,
+        1.0
+      ],
+      [
+        1.2,
+        1.3499999999999999
+      ],
+      [
+        1.65,
+        2.05
+      ],
+      [
+        2.3,
+        2.4499999999999997
+      ],
+      [
+        2.6,
+        2.75
+      ],
+      [
+        3.25,
+        3.4499999999999997
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_07_sprt1.wav": {
+    "timestamps": [
+      [
+        0.6,
+        1.2
+      ],
+      [
+        1.9,
+        2.1
+      ],
+      [
+        2.25,
+        2.75
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_09_sprt1.wav": {
+    "timestamps": [
+      [
+        0.25,
+        0.9500000000000001
+      ],
+      [
+        1.15,
+        1.5999999999999999
+      ],
+      [
+        2.55,
+        2.6999999999999997
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_10_sprt1.wav": {
+    "timestamps": [
+      [
+        0.4,
+        1.05
+      ],
+      [
+        1.4,
+        1.5499999999999998
+      ],
+      [
+        1.75,
+        2.1
+      ],
+      [
+        2.9,
+        3.05
+      ],
+      [
+        3.3,
+        3.4499999999999997
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_11_sprt1.wav": {
+    "timestamps": [
+      [
+        0.55,
+        1.0
+      ],
+      [
+        1.2,
+        1.7999999999999998
+      ],
+      [
+        2.2,
+        2.65
+      ],
+      [
+        3.2,
+        3.35
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_12_sprt1.wav": {
+    "timestamps": [
+      [
+        0.1,
+        0.25
+      ],
+      [
+        0.55,
+        1.0
+      ],
+      [
+        1.1,
+        1.25
+      ],
+      [
+        1.4,
+        1.5499999999999998
+      ],
+      [
+        1.85,
+        2.25
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_13_sprt1.wav": {
+    "timestamps": [
+      [
+        0.3,
+        0.7000000000000001
+      ],
+      [
+        0.85,
+        1.0
+      ],
+      [
+        1.45,
+        1.7999999999999998
+      ],
+      [
+        2.45,
+        2.8
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_14_sprt1.wav": {
+    "timestamps": [
+      [
+        0.1,
+        1.25
+      ],
+      [
+        1.75,
+        1.95
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_15_sprt1.wav": {
+    "timestamps": [
+      [
+        0.3,
+        1.0
+      ],
+      [
+        1.6,
+        1.95
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_16_sprt1.wav": {
+    "timestamps": [
+      [
+        0.2,
+        0.55
+      ],
+      [
+        1.0,
+        1.15
+      ],
+      [
+        1.3,
+        2.0
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_17_sprt1.wav": {
+    "timestamps": [
+      [
+        0.25,
+        0.75
+      ],
+      [
+        0.9,
+        1.25
+      ],
+      [
+        1.4,
+        1.75
+      ],
+      [
+        1.85,
+        2.0
+      ],
+      [
+        2.55,
+        2.85
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_18_sprt1.wav": {
+    "timestamps": [
+      [
+        0.6,
+        1.3499999999999999
+      ],
+      [
+        1.45,
+        1.5999999999999999
+      ],
+      [
+        1.95,
+        2.4499999999999997
+      ],
+      [
+        2.65,
+        2.8
+      ],
+      [
+        2.9,
+        3.05
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_19_sprt1.wav": {
+    "timestamps": [
+      [
+        0.45,
+        0.8
+      ],
+      [
+        1.0,
+        1.2
+      ],
+      [
+        1.45,
+        1.7
+      ],
+      [
+        2.05,
+        2.25
+      ],
+      [
+        2.55,
+        2.9
+      ],
+      [
+        3.15,
+        3.5
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_20_sprt1.wav": {
+    "timestamps": [
+      [
+        0.15,
+        0.35
+      ],
+      [
+        0.45,
+        1.2999999999999998
+      ],
+      [
+        1.5,
+        1.65
+      ],
+      [
+        1.85,
+        2.0
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_21_sprt1.wav": {
+    "timestamps": [
+      [
+        0.15,
+        0.3
+      ],
+      [
+        0.65,
+        1.2
+      ],
+      [
+        1.35,
+        1.5499999999999998
+      ],
+      [
+        1.7,
+        2.25
+      ],
+      [
+        3.65,
+        3.8
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_22_sprt1.wav": {
+    "timestamps": [
+      [
+        0.55,
+        1.0999999999999999
+      ],
+      [
+        1.3,
+        1.75
+      ],
+      [
+        1.9,
+        2.05
+      ],
+      [
+        2.15,
+        2.3
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_23_sprt1.wav": {
+    "timestamps": [
+      [
+        0.8,
+        1.5999999999999999
+      ],
+      [
+        1.75,
+        1.9
+      ],
+      [
+        2.25,
+        2.4
+      ],
+      [
+        2.6,
+        3.3
+      ],
+      [
+        3.85,
+        4.0
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_24_sprt1.wav": {
+    "timestamps": [
+      [
+        0.1,
+        0.25
+      ],
+      [
+        0.45,
+        0.9
+      ],
+      [
+        1.2,
+        1.8499999999999999
+      ],
+      [
+        2.05,
+        2.1999999999999997
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_25_sprt1.wav": {
+    "timestamps": [
+      [
+        0.35,
+        1.2
+      ],
+      [
+        1.75,
+        2.15
+      ],
+      [
+        2.65,
+        2.8
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_26_sprt1.wav": {
+    "timestamps": [
+      [
+        0.2,
+        0.35
+      ],
+      [
+        0.6,
+        1.25
+      ],
+      [
+        1.65,
+        2.1
+      ],
+      [
+        3.2,
+        3.35
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_27_sprt1.wav": {
+    "timestamps": [
+      [
+        0.35,
+        0.8
+      ],
+      [
+        1.2,
+        1.75
+      ],
+      [
+        2.1,
+        2.25
+      ],
+      [
+        2.7,
+        2.85
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_28_sprt1.wav": {
+    "timestamps": [
+      [
+        0.4,
+        0.85
+      ],
+      [
+        1.0,
+        1.15
+      ],
+      [
+        1.35,
+        1.5
+      ],
+      [
+        1.7,
+        1.9
+      ],
+      [
+        2.65,
+        2.8
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_29_sprt1.wav": {
+    "timestamps": [
+      [
+        0.35,
+        0.75
+      ],
+      [
+        0.9,
+        1.2999999999999998
+      ],
+      [
+        1.4,
+        1.5999999999999999
+      ],
+      [
+        1.8,
+        2.25
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_30_sprt1.wav": {
+    "timestamps": [
+      [
+        0.35,
+        1.2999999999999998
+      ],
+      [
+        1.4,
+        1.5499999999999998
+      ],
+      [
+        2.2,
+        2.35
+      ],
+      [
+        2.45,
+        2.6
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_31_sprt1.wav": {
+    "timestamps": [
+      [
+        0.35,
+        1.45
+      ],
+      [
+        1.6,
+        1.75
+      ],
+      [
+        1.85,
+        2.25
+      ],
+      [
+        2.65,
+        2.85
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_32_sprt1.wav": {
+    "timestamps": [
+      [
+        0.7,
+        0.9
+      ],
+      [
+        1.05,
+        1.65
+      ],
+      [
+        2.0,
+        2.15
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_33_sprt1.wav": {
+    "timestamps": [
+      [
+        0.9,
+        1.2999999999999998
+      ],
+      [
+        1.4,
+        1.7999999999999998
+      ],
+      [
+        1.95,
+        2.1999999999999997
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_34_sprt1.wav": {
+    "timestamps": [
+      [
+        0.35,
+        1.0
+      ],
+      [
+        1.3,
+        1.75
+      ],
+      [
+        2.55,
+        2.6999999999999997
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_35_sprt1.wav": {
+    "timestamps": [
+      [
+        0.2,
+        1.7999999999999998
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_36_sprt1.wav": {
+    "timestamps": [
+      [
+        0.4,
+        0.65
+      ],
+      [
+        0.8,
+        1.2
+      ],
+      [
+        1.3,
+        1.45
+      ],
+      [
+        1.85,
+        2.1999999999999997
+      ],
+      [
+        2.45,
+        2.6
+      ],
+      [
+        2.95,
+        3.1
+      ],
+      [
+        3.25,
+        3.4
+      ],
+      [
+        3.75,
+        3.9
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_37_sprt1.wav": {
+    "timestamps": [
+      [
+        0.15,
+        0.3
+      ],
+      [
+        0.4,
+        1.4
+      ],
+      [
+        1.6,
+        1.75
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_38_sprt1.wav": {
+    "timestamps": [
+      [
+        0.15,
+        1.0
+      ],
+      [
+        2.35,
+        2.5
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_39_sprt1.wav": {
+    "timestamps": [
+      [
+        0.4,
+        1.2999999999999998
+      ],
+      [
+        2.65,
+        2.8
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_40_sprt1.wav": {
+    "timestamps": [
+      [
+        0.5,
+        1.4
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_41_sprt1.wav": {
+    "timestamps": [
+      [
+        0.0,
+        0.15
+      ],
+      [
+        0.4,
+        1.3499999999999999
+      ],
+      [
+        1.55,
+        1.7999999999999998
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_42_sprt1.wav": {
+    "timestamps": [
+      [
+        0.35,
+        0.9
+      ],
+      [
+        1.05,
+        1.2999999999999998
+      ],
+      [
+        1.6,
+        1.8499999999999999
+      ],
+      [
+        1.95,
+        2.1
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_43_sprt1.wav": {
+    "timestamps": [
+      [
+        0.3,
+        0.6
+      ],
+      [
+        0.75,
+        1.5999999999999999
+      ],
+      [
+        1.9,
+        2.05
+      ],
+      [
+        2.2,
+        2.35
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_44_sprt1.wav": {
+    "timestamps": [
+      [
+        0.0,
+        0.15
+      ],
+      [
+        0.45,
+        1.7
+      ],
+      [
+        1.9,
+        2.1999999999999997
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_45_sprt1.wav": {
+    "timestamps": [
+      [
+        0.0,
+        0.15
+      ],
+      [
+        0.5,
+        1.05
+      ],
+      [
+        1.2,
+        1.5499999999999998
+      ],
+      [
+        1.75,
+        1.9
+      ],
+      [
+        2.1,
+        2.25
+      ],
+      [
+        2.8,
+        2.9499999999999997
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_46_sprt1.wav": {
+    "timestamps": [
+      [
+        0.15,
+        0.55
+      ],
+      [
+        0.75,
+        1.5999999999999999
+      ],
+      [
+        1.7,
+        1.8499999999999999
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_47_sprt1.wav": {
+    "timestamps": [
+      [
+        0.65,
+        0.9500000000000001
+      ],
+      [
+        1.2,
+        1.5
+      ],
+      [
+        1.9,
+        2.15
+      ],
+      [
+        2.3,
+        2.4499999999999997
+      ],
+      [
+        2.65,
+        2.8
+      ],
+      [
+        2.95,
+        3.1999999999999997
+      ],
+      [
+        3.4,
+        3.55
+      ],
+      [
+        3.8,
+        3.9499999999999997
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_48_sprt1.wav": {
+    "timestamps": [
+      [
+        0.3,
+        0.44999999999999996
+      ],
+      [
+        0.8,
+        1.2
+      ],
+      [
+        1.65,
+        1.8499999999999999
+      ],
+      [
+        2.5,
+        2.6999999999999997
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_49_sprt1.wav": {
+    "timestamps": [
+      [
+        0.45,
+        0.6
+      ],
+      [
+        0.85,
+        1.0
+      ],
+      [
+        1.15,
+        1.3499999999999999
+      ],
+      [
+        1.45,
+        1.65
+      ],
+      [
+        1.75,
+        2.0
+      ],
+      [
+        2.1,
+        2.4
+      ],
+      [
+        3.8,
+        3.9499999999999997
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_50_sprt1.wav": {
+    "timestamps": [
+      [
+        0.25,
+        0.55
+      ],
+      [
+        0.7,
+        1.4
+      ],
+      [
+        1.95,
+        2.1
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_51_sprt1.wav": {
+    "timestamps": [
+      [
+        0.45,
+        0.85
+      ],
+      [
+        1.0,
+        1.2999999999999998
+      ],
+      [
+        1.5,
+        1.95
+      ],
+      [
+        2.75,
+        2.9
+      ],
+      [
+        3.1,
+        3.4499999999999997
+      ],
+      [
+        4.25,
+        4.65
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_52_sprt1.wav": {
+    "timestamps": [
+      [
+        0.5,
+        1.5
+      ],
+      [
+        1.6,
+        1.7999999999999998
+      ],
+      [
+        2.25,
+        2.4
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_53_sprt1.wav": {
+    "timestamps": [
+      [
+        0.4,
+        1.3499999999999999
+      ],
+      [
+        2.1,
+        2.25
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_54_sprt1.wav": {
+    "timestamps": [
+      [
+        1.05,
+        1.5499999999999998
+      ],
+      [
+        1.65,
+        1.7999999999999998
+      ],
+      [
+        1.9,
+        2.25
+      ],
+      [
+        2.4,
+        2.55
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_55_sprt1.wav": {
+    "timestamps": [
+      [
+        0.6,
+        1.0
+      ],
+      [
+        1.65,
+        1.95
+      ],
+      [
+        2.5,
+        2.65
+      ],
+      [
+        2.8,
+        3.5
+      ],
+      [
+        4.25,
+        4.4
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_56_sprt1.wav": {
+    "timestamps": [
+      [
+        0.3,
+        0.44999999999999996
+      ],
+      [
+        0.55,
+        0.7000000000000001
+      ],
+      [
+        1.0,
+        1.7
+      ],
+      [
+        3.2,
+        3.35
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_57_sprt1.wav": {
+    "timestamps": [
+      [
+        0.25,
+        0.4
+      ],
+      [
+        0.75,
+        1.45
+      ],
+      [
+        1.75,
+        1.9
+      ],
+      [
+        2.5,
+        2.6999999999999997
+      ],
+      [
+        3.25,
+        3.4
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_58_sprt1.wav": {
+    "timestamps": [
+      [
+        0.55,
+        1.5999999999999999
+      ],
+      [
+        2.1,
+        2.25
+      ],
+      [
+        2.6,
+        2.75
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_59_sprt1.wav": {
+    "timestamps": [
+      [
+        0.6,
+        1.2
+      ],
+      [
+        1.5,
+        1.8499999999999999
+      ],
+      [
+        2.15,
+        2.3
+      ],
+      [
+        3.05,
+        3.1999999999999997
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_60_sprt1.wav": {
+    "timestamps": [
+      [
+        0.3,
+        0.44999999999999996
+      ],
+      [
+        0.55,
+        0.9500000000000001
+      ],
+      [
+        1.15,
+        1.7
+      ],
+      [
+        2.2,
+        2.35
+      ],
+      [
+        2.55,
+        2.8
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_61_sprt1.wav": {
+    "timestamps": [
+      [
+        0.1,
+        0.85
+      ],
+      [
+        1.9,
+        2.05
+      ],
+      [
+        2.15,
+        2.3
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_62_sprt1.wav": {
+    "timestamps": [
+      [
+        0.5,
+        1.15
+      ],
+      [
+        1.75,
+        2.05
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_63_sprt1.wav": {
+    "timestamps": [
+      [
+        0.45,
+        0.9500000000000001
+      ],
+      [
+        1.1,
+        1.45
+      ],
+      [
+        1.6,
+        1.75
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_64_sprt1.wav": {
+    "timestamps": [
+      [
+        0.25,
+        1.25
+      ],
+      [
+        1.6,
+        1.75
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_65_sprt1.wav": {
+    "timestamps": [
+      [
+        0.5,
+        0.8
+      ],
+      [
+        0.95,
+        1.25
+      ],
+      [
+        1.65,
+        1.7999999999999998
+      ],
+      [
+        2.25,
+        2.5
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_66_sprt1.wav": {
+    "timestamps": [
+      [
+        0.35,
+        1.2
+      ],
+      [
+        2.0,
+        2.3
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_67_sprt1.wav": {
+    "timestamps": [
+      [
+        0.4,
+        1.0999999999999999
+      ],
+      [
+        1.2,
+        1.3499999999999999
+      ],
+      [
+        1.65,
+        1.9
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_68_sprt1.wav": {
+    "timestamps": [
+      [
+        0.25,
+        1.05
+      ],
+      [
+        1.6,
+        1.75
+      ],
+      [
+        2.3,
+        2.4499999999999997
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_69_sprt1.wav": {
+    "timestamps": [
+      [
+        0.75,
+        1.4
+      ],
+      [
+        1.6,
+        1.75
+      ],
+      [
+        2.55,
+        2.6999999999999997
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_70_sprt1.wav": {
+    "timestamps": [
+      [
+        0.4,
+        0.6
+      ],
+      [
+        0.75,
+        1.4
+      ],
+      [
+        1.75,
+        1.9
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_71_sprt1.wav": {
+    "timestamps": [
+      [
+        0.05,
+        0.25
+      ],
+      [
+        0.45,
+        0.85
+      ],
+      [
+        1.15,
+        1.2999999999999998
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_72_sprt1.wav": {
+    "timestamps": [
+      [
+        0.5,
+        1.3499999999999999
+      ],
+      [
+        1.55,
+        1.7
+      ],
+      [
+        2.1,
+        2.25
+      ],
+      [
+        2.95,
+        3.1
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_73_sprt1.wav": {
+    "timestamps": [
+      [
+        0.05,
+        0.2
+      ],
+      [
+        0.45,
+        1.2999999999999998
+      ],
+      [
+        2.2,
+        2.35
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_74_sprt1.wav": {
+    "timestamps": [
+      [
+        0.25,
+        0.9500000000000001
+      ],
+      [
+        1.1,
+        1.25
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_75_sprt1.wav": {
+    "timestamps": [
+      [
+        0.3,
+        0.44999999999999996
+      ],
+      [
+        0.6,
+        1.2999999999999998
+      ],
+      [
+        1.65,
+        1.7999999999999998
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_76_sprt1.wav": {
+    "timestamps": [
+      [
+        0.0,
+        0.35
+      ],
+      [
+        0.65,
+        1.0
+      ],
+      [
+        1.1,
+        1.4
+      ],
+      [
+        2.55,
+        2.6999999999999997
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_77_sprt1.wav": {
+    "timestamps": [
+      [
+        0.4,
+        0.65
+      ],
+      [
+        0.8,
+        1.0
+      ],
+      [
+        1.1,
+        1.2999999999999998
+      ],
+      [
+        1.7,
+        1.95
+      ],
+      [
+        2.55,
+        2.6999999999999997
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_78_sprt1.wav": {
+    "timestamps": [
+      [
+        0.25,
+        0.4
+      ],
+      [
+        0.8,
+        1.0
+      ],
+      [
+        1.15,
+        1.45
+      ],
+      [
+        1.8,
+        2.0
+      ],
+      [
+        2.15,
+        2.65
+      ],
+      [
+        3.25,
+        3.4499999999999997
+      ],
+      [
+        3.9,
+        4.05
+      ],
+      [
+        4.2,
+        4.9
+      ],
+      [
+        5.2,
+        5.3500000000000005
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_79_sprt1.wav": {
+    "timestamps": [
+      [
+        1.0,
+        1.15
+      ],
+      [
+        1.3,
+        1.8499999999999999
+      ],
+      [
+        2.05,
+        2.25
+      ],
+      [
+        2.85,
+        3.55
+      ],
+      [
+        4.15,
+        4.6000000000000005
+      ],
+      [
+        5.5,
+        5.65
+      ],
+      [
+        5.8,
+        6.300000000000001
+      ],
+      [
+        6.8,
+        7.0
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKD02_80_sprt1.wav": {
+    "timestamps": [
+      [
+        0.35,
+        0.55
+      ],
+      [
+        0.75,
+        1.2999999999999998
+      ],
+      [
+        2.1,
+        2.25
+      ],
+      [
+        3.05,
+        3.1999999999999997
+      ],
+      [
+        3.3,
+        3.4499999999999997
+      ],
+      [
+        4.0,
+        4.15
+      ],
+      [
+        4.4,
+        4.95
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKE_01_sprt1.wav": {
+    "timestamps": [
+      [
+        0.3,
+        0.85
+      ],
+      [
+        1.6,
+        1.8499999999999999
+      ],
+      [
+        2.0,
+        2.3
+      ],
+      [
+        2.7,
+        3.05
+      ],
+      [
+        3.25,
+        3.4
+      ],
+      [
+        3.85,
+        4.15
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKE_02_sprt1.wav": {
+    "timestamps": [
+      [
+        0.4,
+        0.8
+      ],
+      [
+        1.0,
+        1.2
+      ],
+      [
+        1.55,
+        1.7999999999999998
+      ],
+      [
+        2.25,
+        2.6
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKE_03_sprt1.wav": {
+    "timestamps": [
+      [
+        0.3,
+        0.55
+      ],
+      [
+        0.75,
+        0.9
+      ],
+      [
+        1.25,
+        1.4
+      ],
+      [
+        1.6,
+        2.35
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKE_04_sprt1.wav": {
+    "timestamps": [
+      [
+        0.15,
+        0.44999999999999996
+      ],
+      [
+        0.65,
+        1.0999999999999999
+      ],
+      [
+        1.3,
+        1.45
+      ],
+      [
+        2.0,
+        2.15
+      ],
+      [
+        2.25,
+        2.65
+      ],
+      [
+        2.95,
+        3.1
+      ],
+      [
+        4.25,
+        4.4
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKE_05_sprt1.wav": {
+    "timestamps": [
+      [
+        0.45,
+        0.65
+      ],
+      [
+        1.05,
+        1.45
+      ],
+      [
+        1.55,
+        1.7
+      ],
+      [
+        1.85,
+        2.55
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKE_06_sprt1.wav": {
+    "timestamps": [
+      [
+        0.1,
+        0.25
+      ],
+      [
+        0.4,
+        0.55
+      ],
+      [
+        0.9,
+        1.2
+      ],
+      [
+        1.3,
+        1.65
+      ],
+      [
+        1.9,
+        2.15
+      ],
+      [
+        2.5,
+        2.65
+      ],
+      [
+        2.75,
+        2.9
+      ],
+      [
+        3.3,
+        3.4499999999999997
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKE_07_sprt1.wav": {
+    "timestamps": [
+      [
+        0.0,
+        0.15
+      ],
+      [
+        0.5,
+        0.85
+      ],
+      [
+        1.15,
+        1.5
+      ],
+      [
+        2.0,
+        2.15
+      ],
+      [
+        2.25,
+        2.4
+      ],
+      [
+        2.7,
+        2.85
+      ],
+      [
+        3.2,
+        3.6
+      ],
+      [
+        4.05,
+        4.2
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKE_08_sprt1.wav": {
+    "timestamps": [
+      [
+        0.05,
+        0.35
+      ],
+      [
+        0.6,
+        0.75
+      ],
+      [
+        1.15,
+        1.2999999999999998
+      ],
+      [
+        1.5,
+        1.65
+      ],
+      [
+        1.85,
+        2.0
+      ],
+      [
+        2.1,
+        2.25
+      ],
+      [
+        2.55,
+        2.9499999999999997
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKE_09_sprt1.wav": {
+    "timestamps": [
+      [
+        0.25,
+        0.4
+      ],
+      [
+        0.8,
+        1.45
+      ],
+      [
+        1.55,
+        1.75
+      ],
+      [
+        1.9,
+        2.05
+      ],
+      [
+        2.5,
+        2.65
+      ],
+      [
+        2.95,
+        3.1
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKE_10_sprt1.wav": {
+    "timestamps": [
+      [
+        0.7,
+        1.0
+      ],
+      [
+        1.2,
+        1.8499999999999999
+      ],
+      [
+        2.0,
+        2.35
+      ],
+      [
+        2.65,
+        2.8
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKE_11_sprt1.wav": {
+    "timestamps": [
+      [
+        0.6,
+        0.75
+      ],
+      [
+        0.95,
+        1.2
+      ],
+      [
+        1.4,
+        1.5499999999999998
+      ],
+      [
+        1.9,
+        2.4499999999999997
+      ],
+      [
+        2.55,
+        2.6999999999999997
+      ],
+      [
+        2.9,
+        3.1999999999999997
+      ],
+      [
+        3.55,
+        3.6999999999999997
+      ],
+      [
+        4.05,
+        4.25
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKE_12_sprt1.wav": {
+    "timestamps": [
+      [
+        0.35,
+        0.5
+      ],
+      [
+        0.8,
+        1.2
+      ],
+      [
+        1.3,
+        1.45
+      ],
+      [
+        1.65,
+        1.7999999999999998
+      ],
+      [
+        2.2,
+        2.55
+      ],
+      [
+        2.75,
+        3.4499999999999997
+      ],
+      [
+        3.7,
+        3.85
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKE_13_sprt1.wav": {
+    "timestamps": [
+      [
+        0.0,
+        0.15
+      ],
+      [
+        0.45,
+        0.6
+      ],
+      [
+        0.75,
+        1.15
+      ],
+      [
+        1.75,
+        2.0
+      ],
+      [
+        2.25,
+        2.5
+      ],
+      [
+        2.9,
+        3.3
+      ],
+      [
+        3.55,
+        4.15
+      ],
+      [
+        4.9,
+        5.050000000000001
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKE_14_sprt1.wav": {
+    "timestamps": [
+      [
+        0.25,
+        0.44999999999999996
+      ],
+      [
+        0.9,
+        1.5
+      ],
+      [
+        2.25,
+        2.6
+      ],
+      [
+        2.75,
+        3.1
+      ],
+      [
+        3.45,
+        3.75
+      ],
+      [
+        3.85,
+        4.1000000000000005
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKE_15_sprt1.wav": {
+    "timestamps": [
+      [
+        0.5,
+        1.4
+      ],
+      [
+        1.6,
+        1.8499999999999999
+      ],
+      [
+        2.15,
+        2.3
+      ],
+      [
+        2.55,
+        2.6999999999999997
+      ],
+      [
+        2.9,
+        3.05
+      ],
+      [
+        3.3,
+        3.4499999999999997
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKE_16_sprt1.wav": {
+    "timestamps": [
+      [
+        0.35,
+        0.55
+      ],
+      [
+        0.8,
+        1.4
+      ],
+      [
+        1.6,
+        1.75
+      ],
+      [
+        2.25,
+        2.6
+      ],
+      [
+        2.8,
+        2.9499999999999997
+      ],
+      [
+        4.5,
+        4.65
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKE_17_sprt1.wav": {
+    "timestamps": [
+      [
+        0.2,
+        0.35
+      ],
+      [
+        0.45,
+        0.85
+      ],
+      [
+        1.4,
+        1.5999999999999999
+      ],
+      [
+        1.7,
+        2.1
+      ],
+      [
+        2.3,
+        2.4499999999999997
+      ],
+      [
+        2.6,
+        2.9499999999999997
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKE_18_sprt1.wav": {
+    "timestamps": [
+      [
+        0.3,
+        0.44999999999999996
+      ],
+      [
+        0.9,
+        1.0999999999999999
+      ],
+      [
+        1.35,
+        1.5499999999999998
+      ],
+      [
+        1.75,
+        2.3
+      ],
+      [
+        2.45,
+        2.6
+      ],
+      [
+        2.85,
+        3.0
+      ],
+      [
+        3.4,
+        3.55
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKE_19_sprt1.wav": {
+    "timestamps": [
+      [
+        0.1,
+        0.3
+      ],
+      [
+        0.55,
+        0.7000000000000001
+      ],
+      [
+        1.0,
+        1.25
+      ],
+      [
+        1.5,
+        1.65
+      ],
+      [
+        1.85,
+        2.0
+      ],
+      [
+        2.15,
+        2.3
+      ],
+      [
+        2.5,
+        2.65
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKE_20_sprt1.wav": {
+    "timestamps": [
+      [
+        0.75,
+        1.4
+      ],
+      [
+        1.65,
+        2.1
+      ],
+      [
+        2.5,
+        2.65
+      ],
+      [
+        2.75,
+        3.15
+      ]
+    ],
+    "language_applied_threshold": "it"
+  },
+  "ISLE_SESS0131_BLOCKE_21_sprt1.wav": {
+    "timestamps": [
+      [
+        0.25,
+        0.5
+      ],
+      [
+        0.75,
+        1.05
+      ],
+      [
+        1.45,
+        1.5999999999999999
+      ],
+      [
+        1.8,
+        2.1999999999999997
+      ],
+      [
+        2.6,
+        3.0
+      ],
+      [
+        3.1,
+        3.25
+      ],
+      [
+        4.2,
+        4.3500000000000005
+      ]
+    ],
+    "language_applied_threshold": "it"
+  }
+}
